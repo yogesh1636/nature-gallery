@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <audio id="bgAudio" autoplay loop>
+        <source src="sound/active.mp3" type="audio/mpeg">
+    </audio>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">🌿 NatureScape</a>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="floating-leaves">
+            <span class="leaf">🍃</span>
+            <span class="leaf">🍂</span>
+            <span class="leaf">🌿</span>
+            <span class="leaf">🍃</span>
+            <span class="leaf">🌱</span>
+        </div>
+        <video id="heroVideo" muted playsinline class="hero-video">
+            <source src="videos/mainnature.mp4" type="video/mp4">
+            <source src="videos/nature.mp4" type="video/mp4">
+            <source src="videos/nature2.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay">
+            <h1 class="hero-title">Discover Nature's Beauty</h1>
+            <p class="hero-subtitle">Immerse yourself in the wonders of the natural world</p>
+            <a href="#gallery" class="cta-button">Explore Gallery</a>
+        </div>
+    </section>
+
+    <section id="gallery" class="full-gallery">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <p class="section-description">A curated collection of nature's finest moments</p>
+            <div class="gallery-grid">
+                <div class="image-card">
+                    <img src="images/p1.jpeg" alt="Nature 1">
+                    <div class="card-caption">Serene Landscape</div>
+                </div>
+                <div class="image-card">
+                    <img src="images/p2.jpeg" alt="Nature 2">
+                    <div class="card-caption">Natural Wonder</div>
+                </div>
+                <div class="image-card">
+                    <img src="images/p3.jpeg" alt="Nature 3">
+                    <div class="card-caption">Wild Beauty</div>
+                </div>
+                <div class="image-card">
+                    <img src="images/p4.jpeg" alt="Nature 4">
+                    <div class="card-caption">Pure Nature</div>
+                </div>
+                <div class="image-card">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=800&fit=crop" alt="Mountain Sunset">
+                    <div class="card-caption">Mountain Sunset</div>
+                </div>
+                <div class="image-card">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&h=800&fit=crop" alt="Forest Path">
+                    <div class="card-caption">Forest Path</div>
+                </div>
+                <div class="image-card">
+                    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&h=800&fit=crop" alt="Mountain Peak">
+                    <div class="card-caption">Mountain Peak</div>
+                </div>
+                <div class="image-card">
+                    <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=800&h=800&fit=crop" alt="Ocean Waves">
+                    <div class="card-caption">Ocean Waves</div>
+                </div>
+            </div>
+            <a href="gallery.html" class="view-more-btn">View Full Gallery →</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About</h2>
+            <div class="about-content">
+                <div class="about-icon">🌍</div>
+                <p>Experience the tranquility and power of nature through our curated collection. This gallery celebrates the beauty of the natural world, bringing calm and inspiration through stunning visuals and ambient sounds.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Images</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">Videos</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Nature</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎥</div>
+                    <h3>Looping Videos</h3>
+                    <p>Immersive nature videos that play continuously</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎵</div>
+                    <h3>Ambient Sounds</h3>
+                    <p>Calming nature sounds for full immersion</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Fully Responsive</h3>
+                    <p>Perfect experience on all devices</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3>Modern Design</h3>
+                    <p>Clean, elegant, and nature-inspired</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>🌿 NatureScape © 2026 | Bringing nature closer through the web</p>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
